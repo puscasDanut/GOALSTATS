@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparator Jucători | GoalStats</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">GOAL<span>STATS</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="comparativ.html" class="active">Comparator</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="istorie.html">Istorie</a></li>
+        </ul>
+    </nav>
+
+    <section class="compare-section">
+        <div class="section-title">
+            <h1>Cifrele Nu Mint</h1>
+            <p>Compară performanțele celor mai buni jucători din istorie.</p>
+        </div>
+
+        <div class="selection-container">
+            <select id="player1" onchange="compare()">
+                <option value="none">Alege Jucător 1</option>
+            </select>
+            <div class="vs-circle">VS</div>
+            <select id="player2" onchange="compare()">
+                <option value="none">Alege Jucător 2</option>
+            </select>
+        </div>
+
+        <div class="comparison-table-container">
+            <table id="comparison-table">
+                <thead>
+                    <tr>
+                        <th id="name1">Jucător 1</th>
+                        <th>Statistici</th>
+                        <th id="name2">Jucător 2</th>
+                    </tr>
+                </thead>
+                <tbody id="stats-body">
+                    <!-- Datele vor fi introduse de JavaScript -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Proiect Atestat - Realizat de Bodea Bianca Patricia</p>
+    </footer>
+
+    <script src="comparator.js"></script>
+</body>
+</html>

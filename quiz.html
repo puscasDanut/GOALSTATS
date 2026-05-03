@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Fotbal | GoalStats</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">GOAL<span>STATS</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="comparativ.html">Comparator</a></li>
+            <li><a href="quiz.html" class="active">Quiz</a></li>
+            <li><a href="istorie.html">Istorie</a></li>
+        </ul>
+    </nav>
+
+    <section class="quiz-container">
+        <div id="quiz-box" class="quiz-card">
+            <h1 class="quiz-title">Test de Cultură Fotbalistică</h1>
+            <hr style="border: 1px solid var(--primary-color); margin-bottom: 20px;">
+            
+            <div id="question-area">
+                <h2 id="question-text">Întrebarea se încarcă...</h2>
+                <div id="answer-buttons" class="btn-grid">
+                    <!-- Butoanele vor fi generate de JS -->
+                </div>
+            </div>
+
+            <div id="result-area" class="hidden">
+                <h2>Felicitări!</h2>
+                <p>Scorul tău final este: <span id="score-val">0</span> / <span id="total-val">0</span></p>
+                <button onclick="location.reload()" class="btn-primary" style="margin-top: 20px;">Reîncepe Quiz-ul</button>
+            </div>
+
+            <div class="quiz-footer">
+                <span id="progress">Întrebarea 1 din 5</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Proiect Atestat - Realizat de Bodea Bianca Patricia</p>
+    </footer>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
